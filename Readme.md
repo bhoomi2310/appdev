@@ -1,3 +1,4 @@
+
 # PS Chosen SIH Hackathon
 
 PS NUMBER: SIH25100
@@ -14,7 +15,7 @@ This README provides an overview of the project, including team details, relevan
 
 **Team Name:** Ctrl+DietCoke
 
-**Team Leader:** [@USERNAME](https://github.com/ARYANPANWAR893)
+**Team Leader:** [https://github.com/ARYANPANWAR893](https://github.com/ARYANPANWAR893)
 
 **Team Members:**
 
@@ -32,4 +33,6 @@ This README provides an overview of the project, including team details, relevan
 - **Live Deployment:** [View Deployment](DEPLOYED LINK IF ANY)
 - **Source Code:** [GitHub Repository](GITHUB LINK TO THE REPO)
 - **Additional Resources:** [Other Relevant Links](ANY OTHER RELEVANT LINKS)
+
+
 
