@@ -28,11 +28,12 @@ This README provides an overview of the project, including team details, relevan
 
 ## Project Links
 
-- **SIH Presentation:** [Final SIH Presentation](URL TO PPT UPLOADED TO GITHUB)
+- **SIH Presentation:** [https://drive.google.com/file/d/1UuooSngM7Y6r1lxq7LVFs_Sp70eQQ7dv/view](URL TO PPT UPLOADED TO GITHUB)
 - **Video Demonstration:** [Watch Video](UNLISTED YOUTUBE LINK)
-- **Live Deployment:** [View Deployment](DEPLOYED LINK IF ANY)
-- **Source Code:** [GitHub Repository](GITHUB LINK TO THE REPO)
-- **Additional Resources:** [Other Relevant Links](ANY OTHER RELEVANT LINKS)
+- **Live Deployment:** [N/A](DEPLOYED LINK IF ANY)
+- **Source Code:** [https://github.com/bhoomi2310/Naksha-SIH](GITHUB LINK TO THE REPO)
+- **ML Model:** [https://github.com/CrossAnushka/SIH-ML-model/tree/main](ANY OTHER RELEVANT LINKS)
+
 
 
 
