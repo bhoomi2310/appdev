@@ -100,4 +100,4 @@ This project leverages the following technologies:
 
 ---
 
-👉 This roadmap ensures the project grows from a **Dwarka prototype** to a **nationwide navigation solution** that truly understands **India’s roads and lifestyle.**  
+This roadmap ensures the project grows from a **Dwarka prototype** to a **nationwide navigation solution** that truly understands **India’s roads and lifestyle.**  
