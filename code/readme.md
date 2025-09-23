@@ -89,7 +89,7 @@ This project leverages the following technologies:
 ---
 
 ## 🔮 Future Roadmap
-- **Expand Dataset Coverage:** Scale beyond Dwarka to capture **Delhi-wide road conditions**.  
+
 - **AI-Powered Predictions:** Use ML models to **predict road wear, congestion, and safety risks** over time.  
 - **Crowdsourced Reporting:** Allow users to **report potholes, broken lights, encroachments** directly in the app.  
 - **Weather & Seasonal Adaptation:** Adjust routing based on **rain, flooding, heatwaves, or pollution levels**.  
