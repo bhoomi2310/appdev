@@ -29,10 +29,11 @@ This README provides an overview of the project, including team details, relevan
 ## Project Links
 
 - **SIH Presentation:** [https://drive.google.com/file/d/1UuooSngM7Y6r1lxq7LVFs_Sp70eQQ7dv/view]
-- **Video Demonstration:** [Watch Video]
+- **Video Demonstration:** [https://youtu.be/DsmrxxytMaA]
 - **Live Deployment:** [N/A]
 - **Source Code:** [https://github.com/bhoomi2310/Naksha-SIH]
 - **ML Model:** [https://github.com/CrossAnushka/SIH-ML-model/tree/main]
+
 
 
 
