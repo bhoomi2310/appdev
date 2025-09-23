@@ -1,5 +1,5 @@
 
-# Team Name: Ctrl + DietCoke
+# Naksha - Navigation for Indian Roads
 
 PS NUMBER: SIH25100
 
@@ -33,6 +33,7 @@ This README provides an overview of the project, including team details, relevan
 - **Live Deployment:** [N/A](DEPLOYED LINK IF ANY)
 - **Source Code:** [https://github.com/bhoomi2310/Naksha-SIH](GITHUB LINK TO THE REPO)
 - **ML Model:** [https://github.com/CrossAnushka/SIH-ML-model/tree/main](ANY OTHER RELEVANT LINKS)
+
 
 
 
